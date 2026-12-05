@@ -1,6 +1,7 @@
-cmake_minimum_required(VERSION 4.1)
-project(untitled1)
+cmake_minimum_required(VERSION 3.20)
+project(BookPhone LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-add_executable(untitled1 main.cpp)
+add_executable(bookphone main.cpp)
